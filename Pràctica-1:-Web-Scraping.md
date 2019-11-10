@@ -1,5 +1,5 @@
 ### Descripció
-L'objectiu d'aquesta pràctica he estat extreure informació de la cotització borsària d'empreses que cotitzen a la borsa de Madrid. La informació s'ha extret del [lloc web de la bolsa de Madrid](http://www.bolsamadrid.es/esp/aspx/Portada/Portada.aspx).
+L'objectiu d'aquesta pràctica he estat extreure informació de la cotització borsària d'empreses que cotitzen a la borsa de Madrid. La informació s'ha extret del [lloc web de la borsa de Madrid](http://www.bolsamadrid.es/esp/aspx/Portada/Portada.aspx).
 ### Membres de l'equip
 La pràctica s'ha realitzat en equip entre **Andrés Laverde Marín** i **Josep Ma Espasa Verdés**
 
